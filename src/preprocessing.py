@@ -248,7 +248,7 @@ class Preprocessor:
         for window in [3, 6]:
             df[f"ndvi_roll_mean_{window}"] = (
                 df.groupby("location_id")["ndvi"]
-                .transform(lambda x: x.rolling(window, min_periods=1).mean())
+                .transform(lambda x: x.shift(1).rolling(window, min_periods=1).mean())
             )
             df[f"precip_roll_sum_{window}"] = (
                 df.groupby("location_id")["precipitation"]
@@ -482,6 +482,7 @@ class Preprocessor:
         report = self.quality_check(df)
         df_clean = self.clean_data(df)
         df_features = self.engineer_features(df_clean)
+        df_features = df_features.sort_values("date",    kind="stable").reset_index(drop=True) 
         X, y = self.select_features(df_features)
         X_train, X_test, y_train, y_test = self.split_data(X, y)
 
