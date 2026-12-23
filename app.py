@@ -257,7 +257,7 @@ def render_sidebar(df: pd.DataFrame) -> dict:
         <div style="color: #AED6F1; font-size: 12px; text-align: center;">
             <b>📖 About</b><br>
             This dashboard analyzes the relationship between climate variables
-            and vegetation health using NASA MODIS NDVI + NOAA climate data.
+            and vegetation health and vegetation health using simulated data.
             <br><br>
             <a href="https://github.com/yourusername/Climate-Vegetation-Analysis"
                style="color: #5DADE2;">🔗 GitHub Repository</a>
