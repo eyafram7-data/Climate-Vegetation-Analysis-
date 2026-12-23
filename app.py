@@ -442,7 +442,7 @@ def render_ndvi_tab(df: pd.DataFrame, filters: dict):
     <div class="info-box">
     <b>💡 What is NDVI?</b> The Normalized Difference Vegetation Index (NDVI) measures
     vegetation health and density from satellite imagery. Values range from 0 (bare soil)
-    to 1 (dense forest). Derived from NASA MODIS satellite data at 1km resolution.
+    to to 1 (dense forest). Values in this dashboard are simulated.
     </div>
     """, unsafe_allow_html=True)
 
