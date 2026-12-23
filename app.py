@@ -988,7 +988,7 @@ def main():
             Using Remote Sensing, Geospatial Analysis & Machine Learning
         </p>
         <p style="margin: 4px 0 0; font-size: 13px; opacity: 0.7;">
-            Data: NASA MODIS NDVI · NOAA Climate · ERA5 Reanalysis | 2000–2023
+            Data: Simulated data for demonstration | 2000–2023
         </p>
     </div>
     """, unsafe_allow_html=True)
