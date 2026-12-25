@@ -1,6 +1,6 @@
 ## Climate Change and Vegetation Dynamics Analysis
 ### Using Remote Sensing and Machine Learning
-
+#### "This project uses synthetically generated data. Results do not reflect real satellite or climate observations."
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python)
