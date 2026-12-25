@@ -11,7 +11,7 @@
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)
 ![Stars](https://img.shields.io/github/stars/eyafram7-data/Climate-Vegetation-Analysis?style=for-the-badge)
 
-**Analyzing the relationship between climate variables and vegetation health using satellite data, geospatial analysis, and machine learning.**
+**Analyzing the relationship between climate variables and vegetation health using synthetic data, geospatial analysis, and machine learning.**
 
 [Live Dashboard](#) · [ View Notebooks](#notebooks) · [ Documentation](#methodology) · [ Report Bug](#) · [ Request Feature](#)
 
@@ -59,7 +59,7 @@
 
 This project investigates the complex relationship between **climate change** and **vegetation dynamics** using:
 
--  **Remote Sensing** — NASA MODIS NDVI satellite data
+-  **Remote Sensing** — Synthetic data
 -  **Climate Data** — Temperature, rainfall, humidity from NOAA & ERA5
 -  **Machine Learning** — Random Forest, XGBoost, SVR, and Linear Regression
 -  **Geospatial Analysis** — Interactive maps with Folium and GeoPandas
